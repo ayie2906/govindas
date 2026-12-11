@@ -17,7 +17,6 @@ The site then goes live at `https://ayie2906.github.io/govindas/`.
 ## Motion
 
 - Hero logo fades in and breathes; a large root watermark turns slowly and follows the mouse
-- Values ticker scrolls along under the hero
 - Sections and cards reveal as they scroll into view; photos drift with a light parallax
 - Header turns to frosted glass once the page is scrolled
 - All motion is switched off for visitors who set "reduce motion" on their device
